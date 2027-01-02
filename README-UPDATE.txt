@@ -1,28 +1,22 @@
-# Sarang Paramane Portfolio — Project Update
+SARANG PARAMANE PORTFOLIO — FINAL CLEANUP UPDATE
 
-This package updates the existing GitHub/Vercel static portfolio.
+This update contains the cleaned homepage, five project case studies, corrected contact page, project gallery styling and optimized project images.
 
-## Included
-- Updated `index.html` with five supplied projects and the existing Business Growth project.
-- `assets/project-gallery.css`
-- Optimized WebP screenshots in `assets/projects/`
-- Updated case study pages: `work/ai-weekly-goals.html`, `work/dairy-management.html`, `work/music-collaboration.html`
-- New pages: `work/cleerly.html`, `work/tudip-website.html`
+CHANGES INCLUDED
+- Removed the Business Growth Course Website project card from the homepage.
+- Removed internal notes and disclaimer-style blocks from the AI Weekly Goal, Dairy Management, Cleerly and BeatBox case studies.
+- Rewrote visible project copy so it reads like portfolio content rather than an editing note.
+- Refined the Tudip website case study wording.
+- Updated Contact page LinkedIn link to your supplied profile.
+- Updated availability wording to full-time opportunities.
+- Kept five projects: AI Weekly Goal, Anchal Dairy, Cleerly, BeatBox and Tudip Digital Website.
 
-## Apply this update without deleting your existing site
+HOW TO APPLY
 1. Extract this ZIP.
-2. Open your existing GitHub repository.
-3. Replace `index.html`.
-4. Merge the package's `assets` folder into the repository's existing `assets` folder. Keep `sarang-paramane.webp`, your resume PDF and all other existing assets.
-5. Merge the package's `work` folder into the repository's existing `work` folder. Keep `business-growth.html`.
-6. Do not replace `styles.css`, `script.js`, `about.html`, `experience.html` or `contact.html`.
-7. Commit the changes. Vercel should automatically redeploy.
+2. In your GitHub repository, upload/replace: index.html, contact.html, assets/project-gallery.css, the files inside assets/projects/, and the five HTML files inside work/.
+3. Keep your existing styles.css, script.js, about.html, experience.html, resume PDF and profile assets.
+4. IMPORTANT: Delete work/business-growth.html from the GitHub repository. Open that file in GitHub, choose the trash/delete option, then commit the deletion. It is intentionally not included in this update ZIP.
+5. Commit the uploaded/replaced files to the main branch. Vercel should automatically redeploy.
+6. After deployment, check the homepage, all five project links and Contact page.
 
-## Content accuracy
-Project descriptions are limited to the details supplied and visible in the uploaded screens. No unverified metrics, research findings, dates or team details are claimed.
-
-
-PROFILE PHOTOS
-- sarang-paramane-professional.webp: used in the homepage hero (formal portrait).
-- sarang-paramane-casual.webp: used in the homepage About section (casual portrait).
-Keep both files inside the repository assets folder. Existing older profile image files can remain; these new references are used by index.html.
+No unverified metrics, research findings or client outcomes have been added.
